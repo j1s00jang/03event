@@ -130,17 +130,21 @@ main {
     grid-row: 1;
 }
 
-.book_list {
+.all_btn_grid {
     display: grid;
-    grid-template-columns: repeat(5, 0fr);
-    gap: 20px;
-    padding: 20px 0;
-    align-items: start;
-    justify-content: center;
-    max-width: 1200px;
-    margin: 0 auto;
-    width: 100%;
-    grid-auto-flow: row;
+    grid-template-columns: 200px auto;
+}
+
+.new_book_grid {
+    display: flex;
+}
+
+.book_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: flex-start;
+    align-items: stretch;
 }
 
 .book_item {
